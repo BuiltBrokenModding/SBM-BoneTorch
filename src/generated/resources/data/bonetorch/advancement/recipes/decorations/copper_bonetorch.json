@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "bonetorch:copper_bonetorch"
+        "recipes": "bonetorch:copper_bonetorch"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "bonetorch:soul_bonetorch"
+        "recipes": "bonetorch:soul_bonetorch"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

@@ -1,0 +1,10 @@
+{
+  "values": [
+    "bonetorch:bonetorch",
+    "bonetorch:wall_bonetorch",
+    "bonetorch:copper_bonetorch",
+    "bonetorch:wall_copper_bonetorch",
+    "bonetorch:soul_bonetorch",
+    "bonetorch:wall_soul_bonetorch"
+  ]
+}
