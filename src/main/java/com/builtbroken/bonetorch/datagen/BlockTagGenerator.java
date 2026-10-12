@@ -17,12 +17,12 @@ public class BlockTagGenerator extends VanillaBlockTagsProvider {
 	@Override
 	protected void addTags(HolderLookup.Provider provider) {
 		tag(BlockTags.WASHED_AWAY_BY_FLUIDS).add(
-			BoneTorchMod.BONETORCH.getKey(),
-			BoneTorchMod.WALL_BONETORCH.getKey(),
-			BoneTorchMod.COPPER_BONETORCH.getKey(),
-			BoneTorchMod.WALL_COPPER_BONETORCH.getKey(),
-			BoneTorchMod.SOUL_BONETORCH.getKey(),
-			BoneTorchMod.WALL_SOUL_BONETORCH.getKey()
+			BoneTorchMod.BONETORCH.key(),
+			BoneTorchMod.WALL_BONETORCH.key(),
+			BoneTorchMod.COPPER_BONETORCH.key(),
+			BoneTorchMod.WALL_COPPER_BONETORCH.key(),
+			BoneTorchMod.SOUL_BONETORCH.key(),
+			BoneTorchMod.WALL_SOUL_BONETORCH.key()
 		);
 	}
 }
